@@ -1,0 +1,6 @@
+{
+  "name": "Ridge Viper",
+  "description": "High-FPS 3D alpine canyon jet combat simulator with authentic pitch, roll, yaw, and throttle physics, escalating dogfight waves, boss aces, and a high-thinking tactical flight coach debrief.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
